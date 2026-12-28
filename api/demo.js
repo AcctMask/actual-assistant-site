@@ -43,12 +43,12 @@ function validEmail(value) {
   const email = safeStr(value);
   if (email.length > 254) return false;
 
-  return /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email);
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 }
 
 function validPhone(value) {
   const phone = safeStr(value);
-  const digits = phone.replace(/\\D/g, "");
+  const digits = phone.replace(/\D/g, "");
 
   return digits.length >= 10 && digits.length <= 15;
 }
@@ -299,6 +299,26 @@ async function sendResendEmail({ apiKey, from, to, subject, html, replyTo, bcc }
   return json || { raw: text };
 }
 
+
+/** Preserve JSON for API clients; give browser visitors an actionable error.
+ * No submitted values or internal diagnostics are included in HTML.
+ */
+function demoRejection(req, res, status, payload, message) {
+  if (!String(req.headers?.accept || "").includes("text/html")) {
+    return res.status(status).json(payload);
+  }
+  res.setHeader("Content-Type", "text/html; charset=utf-8");
+  res.setHeader("Cache-Control", "no-store");
+  return res.status(status).end(`<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Demo request | Actual Assistant</title></head>
+<body style="margin:0;padding:48px 20px;background:#0b1f3a;color:white;font:18px system-ui,sans-serif">
+<main style="max-width:600px;margin:auto"><h1>We couldn't process your demo request</h1>
+<p>${escapeHtml(message)}</p>
+<p><a style="color:#93c5fd" href="/demo.html">Open a fresh demo form</a> or use your browser's Back button to review your details.</p>
+<p>Prefer to contact us directly? Email <a style="color:#93c5fd" href="mailto:support@actualassistance.com">support@actualassistance.com</a>.</p>
+</main></body></html>`);
+}
+
 module.exports = async (req, res) => {
   // Basic CORS (safe for a public demo form)
   res.setHeader("Access-Control-Allow-Origin", "*");
@@ -359,18 +379,18 @@ module.exports = async (req, res) => {
 
   if (honeypot) {
     console.warn("Rejected demo submission: honeypot");
-    return res.status(400).json({
+    return demoRejection(req, res, 400, {
       ok: false,
       error: "Invalid submission",
-    });
+    }, "Please open a fresh form, enter your details, and try again.");
   }
 
   if (!requestIsFromActualAssistance(req)) {
     console.warn("Rejected demo submission: origin");
-    return res.status(403).json({
+    return demoRejection(req, res, 403, {
       ok: false,
       error: "Invalid submission origin",
-    });
+    }, "Please open the demo form directly on actualassistance.com and try again.");
   }
 
   // A real person cannot reasonably complete this form in under 3 seconds.
@@ -381,10 +401,10 @@ module.exports = async (req, res) => {
     formAgeMs > 2 * 60 * 60 * 1000
   ) {
     console.warn("Rejected demo submission: timing");
-    return res.status(400).json({
+    return demoRejection(req, res, 400, {
       ok: false,
       error: "Invalid submission",
-    });
+    }, "Please open a fresh form, enter your details, and try again.");
   }
 
   // Required fields
@@ -413,11 +433,11 @@ module.exports = async (req, res) => {
   if (!cities) missing.push("cities");
 
   if (missing.length) {
-    return res.status(400).json({
+    return demoRejection(req, res, 400, {
       ok: false,
       error: "Missing required fields",
       missing,
-    });
+    }, "Please complete the required fields: " + missing.join(", ") + ".");
   }
 
   const invalid = [];
@@ -467,11 +487,11 @@ module.exports = async (req, res) => {
       invalid,
     });
 
-    return res.status(400).json({
+    return demoRejection(req, res, 400, {
       ok: false,
       error: "Invalid submission",
       invalid,
-    });
+    }, "Please review these fields and try again: " + invalid.join(", ") + ".");
   }
 
   // Email content
