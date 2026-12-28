@@ -119,6 +119,7 @@ button:hover {
       Automated form fillers commonly populate every text input.
     -->
     <div
+      hidden
       aria-hidden="true"
       style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;"
     >
@@ -140,17 +141,17 @@ button:hover {
       value=""
     />
 
-    <input type="text" name="company" placeholder="Company Name" required />
+    <input type="text" name="company" autocomplete="organization" placeholder="Company Name" required />
 
-    <input type="text" name="name" placeholder="Full Name" required />
+    <input type="text" name="name" autocomplete="name" placeholder="Full Name" required />
 
-    <input type="email" name="email" placeholder="Email Address" required />
+    <input type="email" name="email" autocomplete="email" placeholder="Email Address" required />
 
-    <input type="tel" name="phone" placeholder="Phone Number" required />
+    <input type="tel" name="phone" autocomplete="tel" placeholder="Phone Number" required />
 
-    <input type="text" name="state" placeholder="Primary State" required />
+    <input type="text" name="state" autocomplete="address-level1" placeholder="Primary State" required />
 
-    <input type="text" name="cities" placeholder="Primary Cities / Markets" required />
+    <input type="text" name="cities" autocomplete="address-level2" placeholder="Primary Cities / Markets" required />
 
     <select name="crm" required>
       <option value="">Current CRM / System</option>
@@ -163,7 +164,7 @@ button:hover {
       <option value="Other">Other</option>
     </select>
 
-    <input type="url" name="website" placeholder="Website (optional)" />
+    <input type="url" name="website" autocomplete="url" placeholder="Website (optional)" />
 
     <textarea name="challenge" placeholder="Biggest business challenge (optional)"></textarea>
 
