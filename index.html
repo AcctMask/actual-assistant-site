@@ -44,7 +44,15 @@ p{font-size:18px;opacity:.86;line-height:1.6}
 .hero-links a{color:#93c5fd;text-decoration:none}
 .hero-links a:hover{text-decoration:underline}
 .hero-links .sep{opacity:.45;margin:0 10px}
-@media(max-width:900px){h1{font-size:40px}.grid{grid-template-columns:1fr}}
+.hero a[href^="tel:"],.hero a[href^="sms:"]{color:#bfdbfe;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.founder-layout{display:grid;grid-template-columns:112px minmax(0,1fr);gap:24px;align-items:center}
+.founder-photo{width:112px;max-width:100%;height:auto;border-radius:12px;display:block}
+.founder-layout h2{margin:0 0 8px}
+.founder-role{color:#bfdbfe;font-weight:700;margin:0 0 14px}
+.proof-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.next-steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:900px){h1{font-size:40px}.grid{grid-template-columns:1fr}.founder-layout{grid-template-columns:96px minmax(0,1fr)}.founder-photo{width:96px}}
+@media(max-width:480px){.hero{padding:32px 0}.section{padding:20px}.founder-layout{grid-template-columns:80px minmax(0,1fr);gap:14px;align-items:start}.founder-photo{width:80px}.founder-layout h2{font-size:24px}.btn{margin-right:0;max-width:100%;box-sizing:border-box}}
 </style>
 
 <link rel="canonical" href="https://www.actualassistance.com/">
@@ -110,7 +118,7 @@ p{font-size:18px;opacity:.86;line-height:1.6}
     <div class="eyebrow">Actual Assistant</div>
     <h1>Build the Team You Could Never Afford to Hire.</h1>
     <p class="lead">
-      Need an assistant? Or six? Actual Assistant gives you and your business an AI Workforce that works together behind the scenes—answering customers, managing administrative work, preparing estimates, finding new prospects, following up with opportunities, posting to social media, monitoring weather, and keeping you informed with daily business intelligence.
+      Need an assistant? Or six? Actual Assistant gives contractors a coordinated AI workforce to help answer customers, follow up on opportunities and keep the business organized—from the first inquiry to the finished job.<br><strong>Built by a contractor. Put to work in a real contracting business.</strong>
     </p>
     <a href="#workforce" class="btn primary">Meet Your AI Workforce</a>
     <a href="/demo.html" class="btn secondary">Schedule a Live Demo</a>
@@ -133,6 +141,18 @@ p{font-size:18px;opacity:.86;line-height:1.6}
 </div>
   </section>
 
+  <section class="section" id="founder">
+    <div class="founder-layout">
+      <img class="founder-photo" src="/assets/steve-pashoian-founder.webp" alt="Stephen Pashoian, founder of Actual Assistant" width="896" height="1088">
+      <div>
+        <h2>Built by a Business Owner. For Business Owners.</h2>
+        <p class="founder-role">Stephen Pashoian · Founder · Florida contractor · U.S. Air Force veteran</p>
+        <p>I didn't build Actual Assistant because I needed more software. I built it because I needed more help running my business. We put the workforce to work inside Good2Go Roofing &amp; Construction, and now we want to make it available to other business owners.</p>
+        <a href="/about-founder.html" class="btn secondary">About the Founder</a>
+      </div>
+    </div>
+  </section>
+
   <section class="section story">
     <h2>Every business owner knows this feeling.</h2>
     <p>How am I going to return these calls? Where did I put that note? Did I follow up with that prospect? I should be working on SEO. I need to post to socials more often. I wish it was easy to give a preliminary estimate. Driving around for “free estimates” is not free — not for me.</p>
@@ -143,7 +163,7 @@ p{font-size:18px;opacity:.86;line-height:1.6}
 
   <section class="section" id="workforce">
     <h2>Meet Your AI Workforce</h2>
-    <p>Hire one assistant or assemble an entire coordinated workforce over time.</p>
+    <p>Hire one assistant or assemble an entire coordinated workforce over time. Start where your business needs the most help, or schedule a demonstration to see which assistant is right for you.</p>
 
     <div class="grid">
       <div class="card"><h3>Administrative Assistant</h3><p>Never miss another customer inquiry. Your Administrative Assistant acknowledges new customers, keeps conversations moving, documents activity, and lets you focus on running the business.</p><a href="/assistants/administrative-assistant.html" class="btn secondary">Meet This Assistant</a><button class="btn primary buy-btn" onclick="startCheckout('administrative-assistant')">Hire This Assistant</button></div>
@@ -217,12 +237,19 @@ p{font-size:18px;opacity:.86;line-height:1.6}
     </div>
   </section>
 
-  <section class="section">
-    <h2>Production proven.</h2>
+  <section class="section" id="case-study">
+    <h2>A Real Business. Real Results.</h2>
 
-    <p>
-      Actual Assistant is operating in a real contractor business today. Here is a recent 30-day production snapshot from Contractor Navigator.
-    </p>
+    <p>Actual Assistant was developed and implemented within Good2Go Roofing &amp; Construction. The following figures come from its reconciled 2026 operational reporting, through December 29, 2026.</p>
+    <div class="grid proof-grid">
+      <div class="card"><h3>818</h3><p><strong>Customer voice calls</strong></p></div>
+      <div class="card"><h3>1,257</h3><p><strong>Automated text submissions</strong></p></div>
+      <div class="card"><h3>104</h3><p><strong>Opportunities automatically entered through claims and sales email</strong></p></div>
+      <div class="card"><h3>59.5%</h3><p><strong>Qualified opportunities with documented AA engagement</strong> (113 of 190)</p></div>
+    </div>
+    <p class="small">Good2Go's 2026 operating evidence; capabilities were introduced throughout the year. Message submissions are not confirmed deliveries, automatic entry is not acquisition, and engagement does not establish causation. Individual results will vary.</p>
+    <h3 style="margin-top:30px">Earlier 30-day production snapshot</h3>
+    <p>Historical Contractor Navigator snapshot, retained for context. It is not the 2026 annual total.</p>
 
     <div class="grid">
       <div class="card">
@@ -294,7 +321,7 @@ p{font-size:18px;opacity:.86;line-height:1.6}
 
 <div class="card" style="margin-top:22px">
   <h3>What that means in the real business</h3>
-  <p>Actual Assistant has eliminated approximately <strong>75% of the busy work previously handled by the owner</strong>, while <strong>no credible prospect has been lost and every credible prospect has received follow-up</strong>. The exact efficiency gain is difficult to quantify, but the reduction in manual workload is substantial—and the work continues whether the owner is available to handle it or not.</p>
+  <p>In my experience, Actual Assistant has substantially reduced the repetitive work I personally handle. It helps keep customer communications, documents and follow-up organized even when I'm working on something else. We're continuing to measure the impact rather than promising a particular productivity or revenue result.</p>
 </div>
 
     <div>
@@ -347,6 +374,18 @@ p{font-size:18px;opacity:.86;line-height:1.6}
   ============================================================
   -->
 
+  <section class="section" id="getting-started">
+    <h2>Getting Started</h2>
+    <div class="grid next-steps">
+      <div class="card"><h3>See it in action</h3><p>Request a demonstration so we can discuss your business, what takes up your time and which assistant can help.</p></div>
+      <div class="card"><h3>Hire your first assistant</h3><p>Choose the role that fits your needs. Each assistant's page explains its setup and monthly service.</p></div>
+      <div class="card"><h3>Professional setup</h3><p>We configure supported workflows and business information during onboarding.</p></div>
+      <div class="card"><h3>You remain in control</h3><p>Your workforce operates within established permissions and business rules. You retain authority over your business decisions.</p></div>
+    </div>
+    <p><a href="#workforce" class="btn primary">Explore and Hire Your Assistants</a><a href="/demo.html" class="btn secondary">Schedule a Live Demo</a></p>
+    <p><a href="/security.html" style="color:#bfdbfe;font-weight:650">Learn about security and owner control</a></p>
+  </section>
+
   <section class="section" style="text-align:center">
     <div class="card">
       <h2>Prefer to purchase through AWS?</h2>
@@ -382,7 +421,7 @@ async function startCheckout(moduleId){
 <!-- AA_SUPPORT_CONTACT_START -->
 <div style="margin-top:32px;text-align:center;font-size:13px;color:#64748b;">
   Questions? Contact <a href="mailto:support@actualassistance.com">support@actualassistance.com</a><br/>
-  <a href="/privacy.html">Privacy Policy</a> |
+  <a href="/security.html">Security &amp; Owner Control</a> | <a href="/privacy.html">Privacy Policy</a> |
   <a href="/terms.html">Terms &amp; Conditions</a>
 </div>
 <!-- AA_SUPPORT_CONTACT_END -->
