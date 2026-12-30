@@ -44,7 +44,15 @@ p{font-size:18px;opacity:.86;line-height:1.6}
 .hero-links a{color:#93c5fd;text-decoration:none}
 .hero-links a:hover{text-decoration:underline}
 .hero-links .sep{opacity:.45;margin:0 10px}
-@media(max-width:900px){h1{font-size:40px}.grid{grid-template-columns:1fr}}
+.hero a[href^="tel:"],.hero a[href^="sms:"]{color:#bfdbfe;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.founder-layout{display:grid;grid-template-columns:112px minmax(0,1fr);gap:24px;align-items:center}
+.founder-photo{width:112px;max-width:100%;height:auto;border-radius:12px;display:block}
+.founder-layout h2{margin:0 0 8px}
+.founder-role{color:#bfdbfe;font-weight:700;margin:0 0 14px}
+.proof-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.next-steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:900px){h1{font-size:40px}.grid{grid-template-columns:1fr}.founder-layout{grid-template-columns:96px minmax(0,1fr)}.founder-photo{width:96px}}
+@media(max-width:480px){.hero{padding:32px 0}.section{padding:20px}.founder-layout{grid-template-columns:80px minmax(0,1fr);gap:14px;align-items:start}.founder-photo{width:80px}.founder-layout h2{font-size:24px}.btn{margin-right:0;max-width:100%;box-sizing:border-box}}
 </style>
 
 <link rel="canonical" href="https://www.actualassistance.com/">
@@ -102,18 +110,18 @@ p{font-size:18px;opacity:.86;line-height:1.6}
 
 
   <meta property="og:image" content="https://www.actualassistance.com/actual-assistant-og.png">
-  <meta name="twitter:image" content="https://www.actualassistance.com/actual-assistant-og.png"></head>
-<body>
-<div class="container">
-
-  <section class="hero">
+  <meta name="twitter:image" content="https://www.actualassistance.com/actual-assistant-og.png"><style>
+.aa-nav{margin:0 auto;max-width:1120px;padding:16px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;box-sizing:border-box;font:600 15px/1.4 system-ui,sans-serif;color:#fff;border-bottom:1px solid #325071}.aa-nav a{color:#e8f0ff;text-decoration:none}.aa-nav a:hover,.aa-nav a:focus-visible{color:#94c5ff;text-decoration:underline}.aa-nav .aa-brand{font-weight:900;font-size:19px;white-space:nowrap}.aa-nav .aa-links{display:flex;flex:1;gap:16px;flex-wrap:wrap;align-items:center;justify-content:center}.aa-nav .aa-buy,.aa-buy{display:inline-block;background:#2563eb;color:white!important;padding:10px 15px;border-radius:9px;text-decoration:none;font-weight:750}.aa-nav [aria-current="page"]{color:#93c5fd;text-decoration:underline;text-underline-offset:4px}.aa-foot{max-width:1120px;margin:28px auto;padding:20px;text-align:center;border-top:1px solid #23405a;font:14px/1.8 system-ui,sans-serif;color:#d3e2f5}.aa-foot a{color:#bfdbfe}.aa-foot a.aa-buy{margin:0 8px}.aa-flow{max-width:740px;margin:20px auto;display:grid;gap:10px;text-align:center}.aa-flow>div{padding:16px;border:1px solid #3b82f6;border-radius:12px;background:#132e4b}.aa-flow .aa-results{background:#174333;border-color:#4ade80}.aa-flow .aa-arrow{padding:0;border:0;background:none;font-size:24px}.aa-roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}.aa-roles span{background:#152a46;padding:12px;border-radius:10px;font-weight:650}.aa-metric-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}.aa-metric-grid .card{padding:16px}.aa-metric-grid h3{font-size:29px;color:#93c5fd}.aa-metric-grid p{font-size:14px;margin:0}.aa-compact .card{padding:15px}.aa-compact .card h3{font-size:18px}.aa-compact .card p{margin:8px 0}.aa-compact .btn{padding:9px 12px;font-size:14px;margin:4px 3px 4px 0}.aa-compact .card{display:flex;flex-direction:column;align-items:flex-start}.aa-compact .card p{flex:1}.aa-compact .card button{margin-top:5px}.aa-results-link{display:flex;gap:12px;flex-wrap:wrap}.aa-nav a:focus-visible,.aa-buy:focus-visible{outline:3px solid #fbbf24;outline-offset:3px}
+@media(max-width:900px){.aa-nav{gap:12px;justify-content:space-between}.aa-nav .aa-links{order:3;flex-basis:100%;justify-content:flex-start;gap:10px 15px}.aa-metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.aa-compact{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.aa-nav{padding:12px 14px}.aa-nav .aa-links{font-size:13px;gap:8px 12px}.aa-roles,.aa-compact{grid-template-columns:1fr}.aa-metric-grid .card{padding:12px}.aa-metric-grid h3{font-size:24px}.aa-nav .aa-buy{font-size:13px;padding:8px 10px}}
+</style><style>.aa-team-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.aa-team-heading h2{margin:0}.aa-team-heading .btn{margin:0}@media(max-width:600px){.aa-team-heading .btn{width:100%;text-align:center}}</style></head>
+<body><nav class="aa-nav" aria-label="Main navigation"><a class="aa-brand" href="/">Actual Assistant</a><div class="aa-links"><a href="/" aria-current="page">Home</a><a href="/workforce.html">Our Workforce</a><a href="/how-it-works.html">How It Works</a><a href="/good2go-case-study.html">Proven Results</a><a href="/security.html">Security</a><a href="/about-founder.html">About</a></div><a class="aa-buy" href="/workforce.html#full-team">Hire Your Workforce</a></nav><div class="container"><section class="hero">
     <div class="eyebrow">Actual Assistant</div>
     <h1>Build the Team You Could Never Afford to Hire.</h1>
     <p class="lead">
-      Need an assistant? Or six? Actual Assistant gives you and your business an AI Workforce that works together behind the scenes—answering customers, managing administrative work, preparing estimates, finding new prospects, following up with opportunities, posting to social media, monitoring weather, and keeping you informed with daily business intelligence.
+      One assistant can help. A coordinated team can do more. Actual Assistant brings specialized AI professionals together around your business to help answer customers, follow up on estimates, find new opportunities and keep everyday operations organized.<br><strong>You run your business. Your Actual Assistants help keep it running.</strong>
     </p>
-    <a href="#workforce" class="btn primary">Meet Your AI Workforce</a>
     <a href="/demo.html" class="btn secondary">Schedule a Live Demo</a>
+    <a href="#workforce" class="btn secondary">Meet Your AI Workforce</a><a href="/workforce.html#full-team" class="btn primary">Hire the Full Team</a>
 
     <p style="margin-top:18px;">
       <strong>See for yourself.</strong>
@@ -129,188 +137,25 @@ p{font-size:18px;opacity:.86;line-height:1.6}
       <a href="https://www.linkedin.com/company/136046904/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       <span class="sep">|</span>
       <a href="https://www.instagram.com/actualassistant/" target="_blank" rel="noopener noreferrer">Instagram</a>
-    <p><strong>Unlike individual AI tools that work alone, your AI Workforce works together through ECO, sharing information behind the scenes so every assistant stays informed and your business stays synchronized.</strong></p>
+
 </div>
-  </section>
-
-  <section class="section story">
-    <h2>Every business owner knows this feeling.</h2>
-    <p>How am I going to return these calls? Where did I put that note? Did I follow up with that prospect? I should be working on SEO. I need to post to socials more often. I wish it was easy to give a preliminary estimate. Driving around for “free estimates” is not free — not for me.</p>
-    <p>I need to contact adjusters, realtors, GCs, property managers, and past customers. I need referrals. I need to know when storms hit, market those areas, and prove the storm happened. I need estimates followed up, contracts followed up, signatures saved, and every opportunity documented.</p>
-    <p>Outsourcing is expensive. Tools do not talk to each other. Hiring a full staff costs a fortune. And even if you hire people, will they do it consistently?</p>
-    <p class="quote">It is not like having a team of actual assistants.<br/>It is a team of Actual Assistants.</p>
-  </section>
-
-  <section class="section" id="workforce">
-    <h2>Meet Your AI Workforce</h2>
-    <p>Hire one assistant or assemble an entire coordinated workforce over time.</p>
-
-    <div class="grid">
-      <div class="card"><h3>Administrative Assistant</h3><p>Never miss another customer inquiry. Your Administrative Assistant acknowledges new customers, keeps conversations moving, documents activity, and lets you focus on running the business.</p><a href="/assistants/administrative-assistant.html" class="btn secondary">Meet This Assistant</a><button class="btn primary buy-btn" onclick="startCheckout('administrative-assistant')">Hire This Assistant</button></div>
-      <div class="card"><h3>Sales Assistant</h3><p>Turn more estimates into signed contracts. Your Sales Assistant keeps opportunities moving until customers make a decision.</p><a href="/assistants/sales-assistant.html" class="btn secondary">Meet This Assistant</a><button class="btn primary buy-btn" onclick="startCheckout('sales-assistant')">Hire This Assistant</button></div>
-      <div class="card"><h3>Marketing Assistant</h3><p>Keep your company visible while you're working. Your Marketing Assistant continuously builds your online presence.</p><a href="/assistants/marketing-assistant.html" class="btn secondary">Meet This Assistant</a><button class="btn primary buy-btn" onclick="startCheckout('marketing-assistant')">Hire This Assistant</button></div>
-      <div class="card"><h3>Operations Manager</h3><p>Keep every customer, estimate, contract, document, and follow-up organized from beginning to end.</p><a href="/assistants/operations-manager.html" class="btn secondary">Meet This Assistant</a><button class="btn primary buy-btn" onclick="startCheckout('operations-manager')">Hire This Assistant</button></div>
-      <div class="card"><h3>Business Development Assistant</h3><p>Find the right prospects, build qualified audiences, execute professional outreach, and develop relationships that create tomorrow's work.</p><a href="/assistants/business-development-assistant.html" class="btn secondary">Meet This Assistant</a><button class="btn primary buy-btn" onclick="startCheckout('business-development-assistant')">Hire This Assistant</button></div>
-      <div class="card"><h3>Weather Analyst</h3><p>Monitor developing weather, identify affected areas, verify historical events, and prepare professional weather documentation.</p><a href="/assistants/weather-analyst.html" class="btn secondary">Meet This Professional</a><button class="btn primary buy-btn" onclick="startCheckout('storm-opportunity-assistant')">Hire This Professional</button></div>
-      <div class="card"><h3>Business Intelligence Manager</h3><p>Know what deserves your attention today instead of searching for answers.</p><a href="/assistants/business-intelligence-manager.html" class="btn secondary">Meet This Assistant</a><button class="btn primary buy-btn" onclick="startCheckout('business-intelligence-manager')">Hire This Assistant</button></div>
-      <div class="card">
-        <h3>See Your AI Workforce Working Together</h3>
-        <p>Watch your Actual Assistants work independently, hand work across departments, document every meaningful event, notify the right people, and learn together.</p>
-        <a href="https://www.facebook.com/reel/1388286260130776" target="_blank" rel="noopener noreferrer" aria-label="See how the Actual Assistant workforce works">
-          <img src="/assets/actual-assistant-workforce-demo.png" alt="Actual Assistant workforce operating inside Contractor Navigator" style="width:100%;height:auto;border-radius:10px;margin:0 0 16px;display:block;">
-        </a>
-        <a href="https://www.facebook.com/reel/1388286260130776" target="_blank" rel="noopener noreferrer" class="btn primary">See How It Works →</a>
-      </div>
-      <div class="card">
-        <h3>Here’s What It Does</h3>
-        <p>A fast, 2-minute walkthrough of why businesses choose Actual Assistant and how it helps you run a more efficient business.</p>
-        <a href="https://www.facebook.com/reel/2454647758276525" target="_blank" rel="noopener noreferrer" aria-label="Watch Here's What It Does" style="display:block;text-decoration:none;color:white;margin:14px 0 18px">
-          <div style="position:relative;background:#102541;border:1px solid #15517a;border-radius:10px;padding:14px 11px;min-height:180px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;gap:12px">
-            <div style="font-size:10px;font-weight:800;color:#21d6d0">ACTUAL ASSISTANT / GOOD2GO IN ACTION</div>
-            <div style="font-size:13px;font-weight:800">PEOPLE ALWAYS ASK ME...</div>
-            <div style="font-size:clamp(20px,2.4vw,30px);font-weight:900;line-height:1.12">Why purchase<br>Actual Assistant?</div>
-            <div style="font-size:clamp(17px,2vw,23px);font-weight:900;color:#21d6d0">WELL, HERE’S WHY!</div>
-            <div style="font-size:10px;font-weight:800;color:#c2cbdc">RUN A MORE EFFICIENT BUSINESS.<br>SPEND LESS TIME MANAGING IT.</div>
-            <span aria-hidden="true" style="position:absolute;top:45%;left:50%;transform:translate(-50%,-50%);background:#ff1420;border-radius:12px;padding:10px 19px;font-size:24px;color:white">▶</span>
-          </div>
-        </a>
-        <p style="font-size:14px"><a href="mailto:support@actualassistance.com" style="color:#60a5fa;overflow-wrap:anywhere">✉ support@actualassistance.com</a></p>
-        <p style="font-size:14px"><a href="https://www.actualassistance.com/" style="color:#60a5fa;overflow-wrap:anywhere">🌐 www.actualassistance.com</a></p>
-        <a href="https://www.facebook.com/reel/2454647758276525" target="_blank" rel="noopener noreferrer" class="btn primary">Watch the Video →</a>
+  </section><section class="section" id="business-value"><h2>More capacity. Less busywork.</h2><div class="aa-metric-grid"><div class="card"><h3>Lower expenses</h3><p>Consolidate recurring tools and services.</p></div><div class="card"><h3>Less human intervention</h3><p>Reduce routine follow-up and paperwork.</p></div><div class="card"><h3>Greater capacity</h3><p>Support more work without proportional overhead.</p></div><div class="card"><h3>Revenue opportunities</h3><p>Keep more opportunities moving.</p></div></div><p class="small">Business objectives, not guaranteed results.</p><a class="btn secondary" href="/how-it-works.html">See How It Works</a></section><section class="section" id="workforce"><div class="aa-team-heading"><h2>Meet Your AI Workforce</h2><a href="/workforce.html#full-team" class="btn primary">Hire the Entire AI Workforce</a></div><p>Hire the complete team for coordinated support or begin with the individual roles you need. Your assistants share business context and hand work across configured workflows, helping reduce repetitive work and fragmented tools.</p><div class="grid aa-compact"><div class="card"><h3>Administrative Assistant</h3><p>Customer inquiries, calls, messages and documentation.</p><a href="/assistants/administrative-assistant.html" class="btn secondary">Meet This Assistant</a><button class="btn primary buy-btn" onclick="startCheckout('administrative-assistant')">Hire This Assistant</button></div><div class="card"><h3>Sales Assistant</h3><p>Estimates, follow-up and buying signals.</p><a href="/assistants/sales-assistant.html" class="btn secondary">Meet This Assistant</a><button class="btn primary buy-btn" onclick="startCheckout('sales-assistant')">Hire This Assistant</button></div><div class="card"><h3>Marketing Assistant</h3><p>Website content and social visibility.</p><a href="/assistants/marketing-assistant.html" class="btn secondary">Meet This Assistant</a><button class="btn primary buy-btn" onclick="startCheckout('marketing-assistant')">Hire This Assistant</button></div><div class="card"><h3>Operations Manager</h3><p>Customer records, jobs, contracts and documents.</p><a href="/assistants/operations-manager.html" class="btn secondary">Meet This Assistant</a><button class="btn primary buy-btn" onclick="startCheckout('operations-manager')">Hire This Assistant</button></div><div class="card"><h3>Business Development Assistant</h3><p>Qualified prospects and professional outreach.</p><a href="/assistants/business-development-assistant.html" class="btn secondary">Meet This Assistant</a><button class="btn primary buy-btn" onclick="startCheckout('business-development-assistant')">Hire This Assistant</button></div><div class="card"><h3>Weather Analyst</h3><p>Weather monitoring and historical verification.</p><a href="/assistants/weather-analyst.html" class="btn secondary">Meet This Professional</a><button class="btn primary buy-btn" onclick="startCheckout('weather-analyst')">Hire This Professional</button></div><div class="card"><h3>Business Intelligence Manager</h3><p>Reporting, visibility and business priorities.</p><a href="/assistants/business-intelligence-manager.html" class="btn secondary">Meet This Assistant</a><button class="btn primary buy-btn" onclick="startCheckout('business-intelligence-manager')">Hire This Assistant</button></div></div><a class="btn primary" href="/workforce.html#hire">Explore All Hiring Options</a></section><section class="section" id="case-study"><h2>Real business. Documented results.</h2><p>Actual Assistant was developed and implemented within Good2Go Roofing &amp; Construction.</p><div class="aa-metric-grid"><div class="card"><h3>59.5%</h3><p>Qualified opportunities with documented workforce engagement</p></div><div class="card"><h3>104</h3><p>Opportunities automatically entered from email</p></div><div class="card"><h3>818</h3><p>Recorded customer voice calls</p></div><div class="card"><h3>1,257</h3><p>Automated SMS submissions</p></div></div><p class="small">Good2Go 2026 reported evidence; capabilities introduced throughout the year. SMS submissions are not confirmed deliveries; entry is not acquisition.</p><a class="btn primary" href="/good2go-case-study.html">Explore the Good2Go Case Study</a><a class="btn secondary" href="/assets/good2go-2026-public-value-report.pdf">Download the 2026 Value Report</a></section><section class="section" id="founder">
+    <div class="founder-layout">
+      <img class="founder-photo" src="/assets/steve-pashoian-founder.webp" alt="Stephen Pashoian, founder of Actual Assistant" width="896" height="1088">
+      <div>
+        <h2>Built by a Business Owner. For Business Owners.</h2>
+        <p class="founder-role">Stephen Pashoian · Founder · Florida contractor · U.S. Air Force veteran</p>
+        <p>I didn't build Actual Assistant because I needed more software. I built it because I needed more help running my business. We put the workforce to work inside Good2Go Roofing &amp; Construction, and now we want to make it available to other business owners.</p>
+        <a href="/about-founder.html" class="btn secondary">About the Founder</a>
       </div>
     </div>
-  </section>
-
-  <section class="section">
-    <h2>Meet ECO</h2>
-    <p>Every successful company needs someone keeping the business organized. That's ECO.</p>
-    <p>While each Actual Assistant performs a specialized responsibility, ECO quietly coordinates the workforce behind the scenes by organizing customer records, communications, estimates, contracts, documents, follow-up, e-signatures, and operational activity.</p>
-    <p>You remain the owner. ECO simply helps your AI Workforce operate as one coordinated team instead of a collection of disconnected tools.</p>
-  </section>
-
-  <section class="section">
-    <h2>How Your AI Workforce Works Together</h2>
-
-    <p>
-      Actual Assistant brings specialized AI assistants together across your business. They can answer phone calls, take messages, respond by SMS with AI-assisted conversations, acknowledge new inquiries, prepare estimates, follow up with opportunities, support marketing and outreach, monitor weather, organize operations and financial activity, and keep you informed about what is happening across the business.
-    </p>
-
-    <p>
-      Each assistant has a specialized responsibility while the right information moves behind the scenes, allowing the workforce to support your business as one coordinated team.
-    </p>
-
-    <div class="flow">
-      <div>Customer inquiry, phone call, text, estimate request, referral, or storm opportunity</div>
-      <div>Administrative Assistant answers, acknowledges, captures, documents, takes messages, and notifies</div>
-      <div>Sales Assistant prepares estimates, follows up, communicates by SMS, and watches for buying signals</div>
-      <div>Operations Manager coordinates customers, jobs, documents, contracts, e-signatures, and workflow</div>
-      <div>Marketing, business development, weather, finance, and business intelligence support the business</div>
-      <div>Owner leads the company with better visibility and less chaos</div>
-    </div>
-
-    <div style="margin-top:30px;">
-      <img
-        src="assets/actual-assistant-ecosystem-floor-plan.png"
-        alt="Actual Assistant ecosystem floor plan showing the coordinated AI workforce and how it supports the customer business"
-        style="display:block;width:100%;height:auto;border-radius:12px;"
-      >
-    </div>
-  </section>
-
-  <section class="section">
-    <h2>Production proven.</h2>
-
-    <p>
-      Actual Assistant is operating in a real contractor business today. Here is a recent 30-day production snapshot from Contractor Navigator.
-    </p>
-
-    <div class="grid">
-      <div class="card">
-        <h3>13</h3>
-        <p><strong>Reportable Opportunities</strong><br>100% of reportable opportunities · 13 qualified business opportunities during the reporting period.</p>
-      </div>
-
-      <div class="card">
-        <h3>9</h3>
-        <p><strong>AA Engaged</strong><br>69.2% of reportable opportunities had documented customer-facing Actual Assistant participation.</p>
-      </div>
-
-      <div class="card">
-        <h3>3</h3>
-        <p><strong>Work / Scheduled</strong><br>33.3% of AA Engaged · Three AA-engaged opportunities later reached Work / Scheduled.</p>
-      </div>
-
-      <div class="card">
-        <h3>1</h3>
-        <p><strong>Buying Signal After AA</strong><br>11.1% of AA Engaged · A documented buying signal followed earlier AA participation.</p>
-      </div>
-
-      <div class="card">
-        <h3>2</h3>
-        <p><strong>Contracts After AA</strong><br>22.2% of AA Engaged · Two contracts followed documented customer-facing AA participation.</p>
-      </div>
-
-      <div class="card">
-        <h3>1</h3>
-        <p><strong>Signed After AA</strong><br>11.1% of AA Engaged · One signed agreement followed documented AA participation.</p>
-      </div>
-    </div>
-
-
-<div style="margin-top:24px">
-  <h3 style="margin-bottom:14px">Where the opportunities came from</h3>
-
-  <div class="grid three">
+  </section><section class="section" id="getting-started"><h2>Build the workforce your business needs.</h2><p>Choose the complete team or configure individual roles around your business and its locations. We configure supported workflows during onboarding. You remain in charge.</p><a class="btn primary" href="/workforce.html#full-team">Hire Your Workforce</a><a class="btn secondary" href="/demo.html">Schedule a Live Demo</a><p><a href="/security.html" style="color:#bfdbfe">Security and owner control</a></p></section><section class="section" style="text-align:center">
     <div class="card">
-      <h3>5 <span style="font-size:.72em;font-weight:600;opacity:.72">(38.5%)</span></h3>
-      <strong>AA Sources</strong>
-      <p>Actual Assistant-generated or attributable opportunity sources.</p>
+      <h2>Prefer to purchase through AWS?</h2>
+      <p>Actual Assistant is also available through AWS Marketplace for businesses that prefer AWS procurement.</p>
+      <a href="https://aws.amazon.com/marketplace/pp/prodview-2z7hdimnotpiw" class="btn secondary" target="_blank" rel="noopener noreferrer">View Actual Assistant on AWS Marketplace →</a>
     </div>
-
-    <div class="card">
-      <h3>7 <span style="font-size:.72em;font-weight:600;opacity:.72">(53.8%)</span></h3>
-      <strong>Insurance / Carrier / TPA</strong>
-      <p>Opportunities originating through insurance and assignment relationships.</p>
-    </div>
-
-    <div class="card">
-      <h3>1 <span style="font-size:.72em;font-weight:600;opacity:.72">(7.7%)</span></h3>
-      <strong>Unknown / Other</strong>
-      <p>Opportunity without a qualifying identified source.</p>
-    </div>
-  </div>
-</div>
-
-<p><strong>Voice / Intake Population:</strong> 54 customer records were handled during the period. Only 13 (24.1%) became reportable business opportunities; 41 (75.9%) were kept out of opportunity reporting because they contained intake activity without qualifying business evidence. That separation prevents routine calls, robodialers, messages, and other non-opportunity activity from consuming the owner's attention or artificially inflating business-performance reporting.</p>
-
-    <p style="font-size:14px;opacity:.8;">
-      Documented customer-facing Actual Assistant participation followed by later business events. This is chronology, not a claim of causation.
-    </p>
-
-    <p>
-      <strong>One proven end-to-end example:</strong>
-      Actual Assistant has already completed a real production workflow—from generating the opportunity through customer acknowledgement, estimate preparation, automated follow-up, buying signal detection, contract delivery, electronic signature, and completed sale—resulting in an $8,500 roof replacement agreement with minimal owner involvement.
-    </p>
-
-<div class="card" style="margin-top:22px">
-  <h3>What that means in the real business</h3>
-  <p>Actual Assistant has eliminated approximately <strong>75% of the busy work previously handled by the owner</strong>, while <strong>no credible prospect has been lost and every credible prospect has received follow-up</strong>. The exact efficiency gain is difficult to quantify, but the reduction in manual workload is substantial—and the work continues whether the owner is available to handle it or not.</p>
-</div>
-
-    <div>
-      <span class="pill">Lead generated</span>
-      <span class="pill">Inquiry acknowledged</span>
-      <span class="pill">Estimate sent</span>
-      <span class="pill">Follow-up started</span>
-      <span class="pill">Buying signal detected</span>
-      <span class="pill">Owner notified</span>
-      <span class="pill">Contract sent</span>
-      <span class="pill">E-sign completed</span>
-      <span class="pill">Documents saved</span>
-    </div>
-  </section>
-
-  <!--
+  </section><!--
   ============================================================
   HOMEPAGE WORKFORCE PURCHASE SECTION — RETIRED 2026-10-06
   PRESERVED INTENTIONALLY FOR POSSIBLE FUTURE RESTORATION.
@@ -345,25 +190,7 @@ p{font-size:18px;opacity:.86;line-height:1.6}
   ============================================================
   END RETIRED HOMEPAGE WORKFORCE PURCHASE SECTION
   ============================================================
-  -->
-
-  <section class="section" style="text-align:center">
-    <div class="card">
-      <h2>Prefer to purchase through AWS?</h2>
-      <p>Actual Assistant is also available through AWS Marketplace for businesses that prefer AWS procurement.</p>
-      <a href="https://aws.amazon.com/marketplace/pp/prodview-2z7hdimnotpiw" class="btn secondary" target="_blank" rel="noopener noreferrer">View Actual Assistant on AWS Marketplace →</a>
-    </div>
-  </section>
-
-  <section class="section" style="text-align:center">
-    <h2>For the first time, feel like you can breathe again.</h2>
-    <p>Every inquiry acknowledged. Every opportunity moving. Every note documented. Every customer interaction easier to find. Every assistant working together.</p>
-    <a href="/demo.html" class="btn primary">Schedule a Live Demo</a>
-  </section>
-
-</div>
-
-<script>
+  --></div><script>
 async function startCheckout(moduleId){
   try{
     const res = await fetch("/api/create-checkout-session",{
@@ -378,13 +205,11 @@ async function startCheckout(moduleId){
     alert(err.message || "Checkout unavailable");
   }
 }
-</script>
-<!-- AA_SUPPORT_CONTACT_START -->
+</script><!-- AA_SUPPORT_CONTACT_START -->
 <div style="margin-top:32px;text-align:center;font-size:13px;color:#64748b;">
   Questions? Contact <a href="mailto:support@actualassistance.com">support@actualassistance.com</a><br/>
-  <a href="/privacy.html">Privacy Policy</a> |
+  <a href="/security.html">Security &amp; Owner Control</a> | <a href="/privacy.html">Privacy Policy</a> |
   <a href="/terms.html">Terms &amp; Conditions</a>
 </div>
 <!-- AA_SUPPORT_CONTACT_END -->
-</body>
-</html>
+<footer class="aa-foot"><a class="aa-buy" href="/workforce.html#full-team">Hire Your Workforce</a> <a href="/demo.html">Schedule a Live Demo</a><br><a href="/security.html">Security</a> · <a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms &amp; Conditions</a> · <a href="mailto:support@actualassistance.com">Contact</a></footer></body></html>
